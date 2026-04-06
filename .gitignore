@@ -1,0 +1,23 @@
+# KiCad backups and autosaves
+*-backup.*
+_autosave-*
+*.tmp
+*.bak
+*.bck
+*.kicad_prl
+
+# Generated outputs
+*.net
+*.xml
+*.csv
+*.rpt
+
+# Fabrication outputs (optional)
+gerbers/
+plot/
+drill/
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
